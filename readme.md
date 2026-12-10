@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://mateuslazarus.com/card-dark.svg?v=db8f5ef">
-  <source media="(prefers-color-scheme: light)" srcset="https://mateuslazarus.com/card-light.svg?v=d9dfc7c">
-  <img alt="Mateus Lazarus — Senior Full-Stack Product Engineer. 7+ years shipping software, 12B+ requests per year, 99.95% uptime, 150+ engineers using the AI tooling I built." src="https://mateuslazarus.com/card-light.svg?v=d9dfc7c">
+  <source media="(prefers-color-scheme: dark)" srcset="https://mateuslazarus.com/card-dark.svg?v=eaafa1b">
+  <source media="(prefers-color-scheme: light)" srcset="https://mateuslazarus.com/card-light.svg?v=58228b4">
+  <img alt="Mateus Lazarus — Senior Full-Stack Product Engineer. 7+ years shipping software, 12B+ requests per year, 99.95% uptime, 150+ engineers using the AI tooling I built." src="https://mateuslazarus.com/card-light.svg?v=58228b4">
 </picture>
 
 </div>
