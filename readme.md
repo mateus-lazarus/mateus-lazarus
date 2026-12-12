@@ -67,6 +67,3 @@ first loan negotiated to **R$1B**.
 
 <sub>My contribution graph understates volume: most of my work lives in private, NDA-bound
 repositories. Open source is catching up.</sub>
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
